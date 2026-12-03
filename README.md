@@ -14,7 +14,7 @@ Node.js 20 or newer. No npm packages are needed; the examples use Node's built-i
 ## Run
 
 ```bash
-git clone <this repo>
+git clone https://github.com/testerpath-com/testerpath-examples.git
 cd testerpath-examples
 npm run bbwb:blackbox   # 6 black box tests pass, coverage shows lines 14-16 never ran
 npm run bbwb:all        # adds the white box tests: the Rs 5001 test fails on purpose
